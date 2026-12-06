@@ -2,10 +2,10 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Oliver Queen | Hoofdpersonage| Ep1 Afl1 |
+| Felicity Smoak | Hoofdpersonage | Ep1 Afl3 |
+| John Diggle | Hoofdpersonage | Ep1 Afl1 |
+| Laurel Lance| Hoofdpersonage| Ep1 Afl1|
+| Sara Lance | Bijpersonage | Ep1 Afl1|
